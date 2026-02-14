@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - BondBridge AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">🌍 BondBridge AI</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="signup.html" class="active">Sign Up</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="auth-container">
+    <div class="auth-card">
+      <h1>Create Your Account</h1>
+      <p class="subtitle">Join BondBridge AI and find meaningful connections</p>
+
+      <form id="signupForm" class="auth-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter a strong password" required minlength="6">
+        </div>
+
+        <div class="form-group">
+          <label for="location">Location</label>
+          <input type="text" id="location" name="location" placeholder="City, Country" required>
+        </div>
+
+        <div class="form-group">
+          <label for="interests">Interests (comma-separated)</label>
+          <input type="text" id="interests" name="interests" placeholder="e.g., Reading, Travel, Music, Technology" required>
+        </div>
+
+        <div class="form-group">
+          <label for="relationshipType">Type of Relationship You're Looking For</label>
+          <select id="relationshipType" name="relationshipType" required>
+            <option value="">Select relationship type</option>
+            <option value="friend">Friend</option>
+            <option value="sister">Sister</option>
+            <option value="brother">Brother</option>
+            <option value="mentor">Mentor</option>
+            <option value="parent-like figure">Parent-like Figure</option>
+            <option value="grandparents">Grandparents</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+
+        <div id="message" class="message hidden"></div>
+      </form>
+
+      <p class="auth-footer">
+        Already have an account? <a href="login.html">Login here</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/signup.js"></script>
+</body>
+</html>

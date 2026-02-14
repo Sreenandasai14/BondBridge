@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat - BondBridge AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">🌍 BondBridge AI</div>
+      <ul class="nav-links">
+        <li><a href="profile.html">👤 Profile</a></li>
+        <li><a href="dashboard.html">🎯 Matches</a></li>
+        <li><a href="chat.html" class="active">💬 Chat</a></li>
+        <li><a href="#" onclick="logout()" style="cursor: pointer;">🚪 Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="chat-container">
+    <div class="chat-sidebar">
+      <h3>Your Chats</h3>
+      <div id="conversationsList" class="conversations-list">
+        <!-- Conversations will be inserted here -->
+      </div>
+      <div id="noConversations" class="no-conversations">
+        <p>No active conversations yet. <a href="dashboard.html">Start a chat!</a></p>
+      </div>
+    </div>
+
+    <div class="chat-main">
+      <div id="noChatSelected" class="no-chat-selected">
+        <div class="empty-state">
+          <div class="empty-icon">💬</div>
+          <h2>Select a Conversation</h2>
+          <p>Choose a match from the left to start chatting or find new matches</p>
+          <a href="dashboard.html" class="btn btn-primary">View Matches</a>
+        </div>
+      </div>
+
+      <div id="chatWindow" class="chat-window hidden">
+        <div class="chat-header">
+          <h2 id="chatPartnerName"></h2>
+          <button id="closeChat" class="btn btn-secondary">✕</button>
+        </div>
+
+        <div id="messagesContainer" class="messages-container">
+          <!-- Messages will be inserted here -->
+        </div>
+
+        <div class="typing-indicator hidden" id="typingIndicator">
+          <span></span><span></span><span></span>
+        </div>
+
+        <div class="chat-input-area">
+          <form id="chatForm" class="chat-input-form">
+            <input 
+              type="text" 
+              id="messageInput" 
+              placeholder="Type a message..." 
+              required
+            >
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - BondBridge AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">🌍 BondBridge AI</div>
+      <ul class="nav-links">
+        <li><a href="profile.html" class="active">👤 Profile</a></li>
+        <li><a href="dashboard.html">🎯 Matches</a></li>
+        <li><a href="chat.html">💬 Chat</a></li>
+        <li><a href="#" onclick="logout()" style="cursor: pointer;">🚪 Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="profile-container">
+    <div class="profile-card">
+      <div class="profile-header">
+        <div class="profile-avatar">👤</div>
+        <h1 id="profileName"></h1>
+        <p id="profileRelationship" class="relationship-type"></p>
+      </div>
+
+      <div class="profile-info">
+        <div class="info-section">
+          <h3>Contact Information</h3>
+          <div class="info-item">
+            <label>Email:</label>
+            <p id="profileEmail"></p>
+          </div>
+        </div>
+
+        <div class="info-section">
+          <h3>Location</h3>
+          <div class="info-item">
+            <label>📍 Location:</label>
+            <p id="profileLocation"></p>
+          </div>
+        </div>
+
+        <div class="info-section">
+          <h3>Interests</h3>
+          <div id="profileInterests" class="interests-list">
+            <!-- Interests will be inserted here -->
+          </div>
+        </div>
+
+        <div class="info-section">
+          <h3>Looking For</h3>
+          <div class="info-item">
+            <label>Relationship Type:</label>
+            <p id="profileType"></p>
+          </div>
+        </div>
+
+        <div class="info-section">
+          <h3>Member Since</h3>
+          <div class="info-item">
+            <label>Joined:</label>
+            <p id="profileDate"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-actions">
+        <button class="btn btn-secondary" onclick="window.location.href='dashboard.html'">← Back to Matches</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/profile.js"></script>
+</body>
+</html>
